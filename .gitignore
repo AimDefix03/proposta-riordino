@@ -1,0 +1,11 @@
+# I dati aziendali non vanno mai su GitHub: si caricano solo i file finti in esempi/
+*.xlsx
+*.xls
+*.csv
+!esempi/*.xlsx
+
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+*.numbers
