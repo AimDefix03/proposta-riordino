@@ -1,6 +1,6 @@
 # Proposta di riordino
 
-Da giacenze e vendite mensili a un file Excel che dice **cosa riordinare, quanto e con che urgenza**.
+Legge giacenze e vendite mensili e prepara un file Excel con gli articoli da riordinare, le quantità e l'urgenza.
 
 ![Proposta d'ordine con i dati di esempio](esempi/schermata.png)
 
@@ -21,13 +21,13 @@ settimane, uno lento ogni due mesi.
 | Caso | Cosa succede | Perché |
 |---|---|---|
 | Un mese gonfiato da un solo grosso ordine | Escluso dalla media e segnalato | Il confronto è con la mediana: la media sarebbe già alterata dal picco |
-| Vendite in crescita da più mesi | Non escluse, segnalate | È un andamento, non un'eccezione |
+| Vendite in crescita da più mesi | Non escluse, segnalate | La richiesta sta salendo e la media deve tenerne conto |
 | Mese in corso | Non va inserito | È incompleto e abbasserebbe la media |
 | Articolo esaurito | Segnalato | Le vendite sono basse perché mancava la merce, non la richiesta |
 | Articolo con "sì" nella colonna facoltativa `Non riordinare` | Fuori dalla proposta, elencato a parte | Un prodotto fuori catalogo non va ricomprato, anche se si vendeva bene |
-| Dati incoerenti (giacenza negativa, codice doppio) | Fuori dalla proposta, elencati con il motivo | Nessun articolo sparisce in silenzio |
+| Dati incoerenti (giacenza negativa, codice doppio) | Fuori dalla proposta, elencati con il motivo | Così si possono correggere nel gestionale |
 
-Il file Excel contiene formule, non solo risultati: cambiando i giorni di un fornitore le quantità si aggiornano. La decisione
+Nel file Excel ci sono le formule: cambiando i giorni di un fornitore le quantità si aggiornano. La decisione
 finale resta a chi ordina.
 
 ## Uso
